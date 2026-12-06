@@ -1,5 +1,5 @@
-{{- /* docs/templates.md, Home: the statement on the frost (inside the backdrop's top fade), selected work, recent
-       writing, capabilities. */ -}}
+{{- /* docs/templates.md, Home: the statement on the frost (inside the backdrop's top fade), selected work and
+       recent writing. */ -}}
 {{ define "main" }}
 <div class="cx-container">
   <section class="cx-page-head" aria-labelledby="statement-title">
@@ -39,17 +39,6 @@
       {{ partial "motifspec/post-list-item.html" (dict "page" . "level" 3) }}
       {{- end }}
     </ol>
-  </section>
-  {{- end }}
-
-  {{- with .Content }}
-  <section class="cx-section" id="capabilities" aria-labelledby="capabilities-title">
-    <div class="cx-section__head">
-      {{ partial "motifspec/section-heading.html" (dict "id" "capabilities" "title" "Capabilities") }}
-    </div>
-    <div class="cx-prose">
-      {{ . }}
-    </div>
   </section>
   {{- end }}
 </div>
